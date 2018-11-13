@@ -1,7 +1,7 @@
 A Github repo for collaboration between the NIEM Technical Architecture Committee (NTAC) and the NIEM Business Architecture Committee (NBAC).
 
-Issue tracker: <https://github.com/NIEM/NBAC-NTAC-collaboration/issues>
-Issue project board: <https://github.com/NIEM/NBAC-NTAC-collaboration/projects/1>
+- Issue tracker: <https://github.com/NIEM/NBAC-NTAC-collaboration/issues>
+- Issue project board: <https://github.com/NIEM/NBAC-NTAC-collaboration/projects/1>
 
 # Issue conventions
 
